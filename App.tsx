@@ -1,28 +1,30 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
+import { NavigationContainer } from '@react-navigation/native';
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import { useEffect, useState } from 'react';
+import Jellyriddlecreatureld from './Jellyriddlecreaturesrc/Jellyriddlecreaturecmpnts/Jellyriddlecreatureld';
+import Jellyriddlecreaturerts from './Jellyriddlecreaturesrc/Jellyriddlecreaturenv/Jellyriddlecreaturerts';
+import { ContextProvider } from './Jellyriddlecreaturesrc/Jellyriddlecreaturestr/jellyriddlecreaturecntxt';
+import Toast from 'react-native-toast-message';
 
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
+const App = () => {
+  const [isLdng, setIsLdng] = useState(true);
+
+  useEffect(() => {
+    const ldngtmr = setTimeout(() => {
+      setIsLdng(false);
+    }, 6000);
+
+    return () => clearTimeout(ldngtmr);
+  }, []);
 
   return (
-    <View style={styles.container}>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <NewAppScreen templateFileName="App.tsx" />
-    </View>
+    <NavigationContainer>
+      <ContextProvider>
+        {isLdng ? <Jellyriddlecreatureld /> : <Jellyriddlecreaturerts />}
+        <Toast position="top" topOffset={40} />
+      </ContextProvider>
+    </NavigationContainer>
   );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
+};
 
 export default App;

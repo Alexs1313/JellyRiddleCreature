@@ -12,6 +12,14 @@
 		6B0DA9687D894B747A23E154 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		D1A578BD2EFD7235000B89C6 /* AVKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1A578BC2EFD7235000B89C6 /* AVKit.framework */; };
+		D1A578BF2EFD723A000B89C6 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1A578BE2EFD723A000B89C6 /* AudioToolbox.framework */; };
+		D1A578C12EFD723F000B89C6 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D1A578C02EFD723F000B89C6 /* AVFoundation.framework */; };
+		D1A578C32EFD7266000B89C6 /* calm-acoustic-quiet-quest-251658.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D1A578C22EFD7266000B89C6 /* calm-acoustic-quiet-quest-251658.mp3 */; };
+		28B57822B20F4139A5157C9E /* Nunito-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1011627DB6294036A8C9ADDD /* Nunito-Medium.ttf */; };
+		9D67A2DD55BB417982487CF4 /* Nunito-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B942287B5E004726A9924FF2 /* Nunito-Regular.ttf */; };
+		37BE8C6DB17D46C5BA6145F5 /* Nunito-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 28CEC1A7BD6C42F8BD322EF1 /* Nunito-Bold.ttf */; };
+		2C9A6CAE4A9D476E92B66D07 /* Nunito-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A59A524A787A478CB9E4F587 /* Nunito-Black.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,7 +32,15 @@
 		5DCACB8F33CDC322A6C60F78 /* libPods-JellyRiddleCreature.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-JellyRiddleCreature.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = JellyRiddleCreature/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = JellyRiddleCreature/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D1A578BC2EFD7235000B89C6 /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = System/Library/Frameworks/AVKit.framework; sourceTree = SDKROOT; };
+		D1A578BE2EFD723A000B89C6 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		D1A578C02EFD723F000B89C6 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		D1A578C22EFD7266000B89C6 /* calm-acoustic-quiet-quest-251658.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "calm-acoustic-quiet-quest-251658.mp3"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		1011627DB6294036A8C9ADDD /* Nunito-Medium.ttf */ = {isa = PBXFileReference; name = "Nunito-Medium.ttf"; path = "../assets/fonts/Nunito-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B942287B5E004726A9924FF2 /* Nunito-Regular.ttf */ = {isa = PBXFileReference; name = "Nunito-Regular.ttf"; path = "../assets/fonts/Nunito-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		28CEC1A7BD6C42F8BD322EF1 /* Nunito-Bold.ttf */ = {isa = PBXFileReference; name = "Nunito-Bold.ttf"; path = "../assets/fonts/Nunito-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A59A524A787A478CB9E4F587 /* Nunito-Black.ttf */ = {isa = PBXFileReference; name = "Nunito-Black.ttf"; path = "../assets/fonts/Nunito-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -32,6 +48,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D1A578C12EFD723F000B89C6 /* AVFoundation.framework in Frameworks */,
+				D1A578BF2EFD723A000B89C6 /* AudioToolbox.framework in Frameworks */,
+				D1A578BD2EFD7235000B89C6 /* AVKit.framework in Frameworks */,
 				0C80B921A6F3F58F76C31292 /* libPods-JellyRiddleCreature.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -54,6 +73,9 @@
 		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				D1A578C02EFD723F000B89C6 /* AVFoundation.framework */,
+				D1A578BE2EFD723A000B89C6 /* AudioToolbox.framework */,
+				D1A578BC2EFD7235000B89C6 /* AVKit.framework */,
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
 				5DCACB8F33CDC322A6C60F78 /* libPods-JellyRiddleCreature.a */,
 			);
@@ -75,6 +97,8 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				D1A578C22EFD7266000B89C6 /* calm-acoustic-quiet-quest-251658.mp3 */,
+				AFF9094D6FD44EE7A3B1C5EF /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -87,6 +111,18 @@
 				13B07F961A680F5B00A75B9A /* JellyRiddleCreature.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AFF9094D6FD44EE7A3B1C5EF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1011627DB6294036A8C9ADDD /* Nunito-Medium.ttf */,
+				B942287B5E004726A9924FF2 /* Nunito-Regular.ttf */,
+				28CEC1A7BD6C42F8BD322EF1 /* Nunito-Bold.ttf */,
+				A59A524A787A478CB9E4F587 /* Nunito-Black.ttf */,
+			);
+			name = Resources;
+			path = "";
 			sourceTree = "<group>";
 		};
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
@@ -161,6 +197,11 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				6B0DA9687D894B747A23E154 /* PrivacyInfo.xcprivacy in Resources */,
+				D1A578C32EFD7266000B89C6 /* calm-acoustic-quiet-quest-251658.mp3 in Resources */,
+				28B57822B20F4139A5157C9E /* Nunito-Medium.ttf in Resources */,
+				9D67A2DD55BB417982487CF4 /* Nunito-Regular.ttf in Resources */,
+				37BE8C6DB17D46C5BA6145F5 /* Nunito-Bold.ttf in Resources */,
+				2C9A6CAE4A9D476E92B66D07 /* Nunito-Black.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
