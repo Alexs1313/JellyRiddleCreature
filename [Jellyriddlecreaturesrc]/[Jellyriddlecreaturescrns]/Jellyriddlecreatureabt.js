@@ -3,7 +3,8 @@ import { View, Text, Image, TouchableOpacity, Share } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import LinearGradient from 'react-native-linear-gradient';
 
-import Jellyriddlecreaturebckgrnd from '../Jellyriddlecreaturecmpnts/Jellyriddlecreaturebckgrnd';
+// local
+import Jellyriddlecreaturebckgrnd from '../[Jellyriddlecreaturecmpnts]/Jellyriddlecreaturebckgrnd';
 import { about } from '../jellyriddlecreaturestls';
 
 const Jellyriddlecreatureabt = () => {

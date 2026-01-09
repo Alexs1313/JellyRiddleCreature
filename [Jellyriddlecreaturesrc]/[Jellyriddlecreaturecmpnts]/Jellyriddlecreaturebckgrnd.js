@@ -1,6 +1,6 @@
 import React from 'react';
 import { ImageBackground, ScrollView } from 'react-native';
-import { useBackground } from '../Jellyriddlecreaturestr/jellyriddlecreaturecntxt';
+import { useBackground } from '../[Jellyriddlecreaturestr]/jellyriddlecreaturecntxt';
 
 const Jellyriddlecreaturebckgrnd = ({ children }) => {
   const { bg } = useBackground();

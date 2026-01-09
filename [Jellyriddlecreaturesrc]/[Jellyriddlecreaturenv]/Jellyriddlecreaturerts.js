@@ -1,10 +1,12 @@
 import { createStackNavigator } from '@react-navigation/stack';
-import Jellyriddlecreatureonbrd from '../Jellyriddlecreaturescrns/Jellyriddlecreatureonbrd';
-import Jellyriddlecreaturehmscrn from '../Jellyriddlecreaturescrns/Jellyriddlecreaturehmscrn';
-import Jellyriddlecreaturegm from '../Jellyriddlecreaturescrns/Jellyriddlecreaturegm';
-import Jellyriddlecreaturefd from '../Jellyriddlecreaturescrns/Jellyriddlecreaturefd';
-import Jellyriddlecreatureabt from '../Jellyriddlecreaturescrns/Jellyriddlecreatureabt';
-import Jellyriddlecreaturesttngs from '../Jellyriddlecreaturescrns/Jellyriddlecreaturesttngs';
+
+// views
+import Jellyriddlecreatureonbrd from '../[Jellyriddlecreaturescrns]/Jellyriddlecreatureonbrd';
+import Jellyriddlecreaturehmscrn from '../[Jellyriddlecreaturescrns]/Jellyriddlecreaturehmscrn';
+import Jellyriddlecreaturegm from '../[Jellyriddlecreaturescrns]/Jellyriddlecreaturegm';
+import Jellyriddlecreaturefd from '../[Jellyriddlecreaturescrns]/Jellyriddlecreaturefd';
+import Jellyriddlecreatureabt from '../[Jellyriddlecreaturescrns]/Jellyriddlecreatureabt';
+import Jellyriddlecreaturesttngs from '../[Jellyriddlecreaturescrns]/Jellyriddlecreaturesttngs';
 
 const Stack = createStackNavigator();
 

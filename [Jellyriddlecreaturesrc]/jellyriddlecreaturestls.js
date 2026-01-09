@@ -1,5 +1,7 @@
 import { StyleSheet } from 'react-native';
 
+// my styles :)
+
 export const about = StyleSheet.create({
   container: {
     flex: 1,
@@ -51,6 +53,8 @@ export const about = StyleSheet.create({
     borderRadius: 50,
   },
 });
+
+// styles for feed screen
 
 export const feed = StyleSheet.create({
   container: {
@@ -142,6 +146,8 @@ export const feed = StyleSheet.create({
     color: '#7B1166',
   },
 });
+
+// styles for game screen
 
 export const jellygame = StyleSheet.create({
   container: {
@@ -264,7 +270,7 @@ export const jellygame = StyleSheet.create({
   resultBox: {
     backgroundColor: '#FFF',
     borderRadius: 50,
-    padding: 30,
+    padding: 14,
     width: '90%',
     alignItems: 'center',
     borderWidth: 5,
@@ -340,6 +346,8 @@ export const jellygame = StyleSheet.create({
     paddingHorizontal: 30,
   },
 });
+
+// styles for home screen
 
 export const home = StyleSheet.create({
   jellycreaturecontainer: {
@@ -465,6 +473,8 @@ export const home = StyleSheet.create({
     color: '#2ECC71',
   },
 });
+
+// styles for setup screen
 
 export const setup = StyleSheet.create({
   container: {

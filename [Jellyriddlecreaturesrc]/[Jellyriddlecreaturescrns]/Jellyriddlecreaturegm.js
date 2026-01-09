@@ -12,21 +12,23 @@ import {
   Platform,
 } from 'react-native';
 import LinearGradient from 'react-native-linear-gradient';
-import Jellyriddlecreaturebckgrnd from '../Jellyriddlecreaturecmpnts/Jellyriddlecreaturebckgrnd';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
 import { BlurView } from '@react-native-community/blur';
 import Orientation from 'react-native-orientation-locker';
+
+// local
+import Jellyriddlecreaturebckgrnd from '../[Jellyriddlecreaturecmpnts]/Jellyriddlecreaturebckgrnd';
 import { jellygame } from '../jellyriddlecreaturestls';
 
 const { width, height } = Dimensions.get('window');
 
+// helpers
 const jllFrts = [
   { id: 'green', img: require('../../assets/images/jellyfruit1.png') },
   { id: 'purple', img: require('../../assets/images/jellyfruit2.png') },
   { id: 'grape', img: require('../../assets/images/jellyfruit3.png') },
   { id: 'red', img: require('../../assets/images/jellyfruit4.png') },
 ];
-const STORAGE_KEY = '@JELLY_FRUITS';
 
 const EMPTY_FRUITS = {
   green: 0,
@@ -35,11 +37,12 @@ const EMPTY_FRUITS = {
   red: 0,
 };
 
+const STORAGE_KEY = '@JELLY_FRUITS';
+
 const GAME_TIME = 30;
 
 const FallingFruit = ({ fruit, onCatch }) => {
   const translateY = useRef(new Animated.Value(-80)).current;
-
   const jllLft = useRef(Math.random() * (width - 80)).current;
 
   useEffect(() => {
@@ -70,6 +73,7 @@ const FallingFruit = ({ fruit, onCatch }) => {
 };
 
 const Jellyriddlecreaturegm = () => {
+  // states
   const [timeLeft, setTimeLeft] = useState(GAME_TIME);
   const [fruits, setFruits] = useState([]);
   const [paused, setPaused] = useState(false);
@@ -82,6 +86,8 @@ const Jellyriddlecreaturegm = () => {
     grape: 0,
     red: 0,
   });
+
+  // eff
 
   useFocusEffect(
     useCallback(() => {
@@ -102,6 +108,8 @@ const Jellyriddlecreaturegm = () => {
         grape: CrrFrts.grape + nwFrts.grape,
         red: CrrFrts.red + nwFrts.red,
       };
+
+      console.log('saved!!');
 
       await AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
     } catch (error) {
@@ -145,6 +153,8 @@ const Jellyriddlecreaturegm = () => {
     setFruits(prevFrt => prevFrt.filter(frt => frt.key !== key));
   };
 
+  // fu
+
   const rstrtGm = () => {
     setTimeLeft(GAME_TIME);
     setScore({ green: 0, purple: 0, grape: 0, red: 0 });
@@ -152,6 +162,8 @@ const Jellyriddlecreaturegm = () => {
     setGameOver(false);
     setPaused(false);
     setSaved(false);
+
+    console.log('restart!');
   };
 
   const frmtJllTm = seconds => {
@@ -167,6 +179,8 @@ const Jellyriddlecreaturegm = () => {
     Share.share({
       message: shareMessage,
     });
+
+    console.log('shared!');
   };
 
   return (
@@ -354,7 +368,7 @@ const Jellyriddlecreaturegm = () => {
             </View>
 
             <TouchableOpacity
-              style={{ position: 'absolute', bottom: 40, alignSelf: 'center' }}
+              style={{ alignSelf: 'center', marginTop: 10 }}
               onPress={() => {
                 navigation.popToTop();
                 setGameOver(false);

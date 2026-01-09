@@ -9,9 +9,11 @@ import {
 } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
-import Jellyriddlecreaturebckgrnd from '../Jellyriddlecreaturecmpnts/Jellyriddlecreaturebckgrnd';
-import { useBackground } from '../Jellyriddlecreaturestr/jellyriddlecreaturecntxt';
 import Toast from 'react-native-toast-message';
+
+// local
+import Jellyriddlecreaturebckgrnd from '../[Jellyriddlecreaturecmpnts]/Jellyriddlecreaturebckgrnd';
+import { useBackground } from '../[Jellyriddlecreaturestr]/jellyriddlecreaturecntxt';
 import { feed } from '../jellyriddlecreaturestls';
 
 const jllFrts = [
@@ -20,6 +22,8 @@ const jllFrts = [
   { id: 'grape', img: require('../../assets/images/jellyFeedGrape.png') },
   { id: 'red', img: require('../../assets/images/jellyFeedRed.png') },
 ];
+
+// keys
 
 const STORAGE_FRUITS = '@JELLY_FRUITS';
 const STORAGE_HUNGRY_UNTIL = '@NIBBO_HUNGRY_UNTIL';
@@ -35,13 +39,18 @@ const EMPTY_FRUITS = {
 const FIVE_HOURS = 5 * 60 * 60 * 1000;
 
 const Jellyriddlecreaturefd = () => {
+  // states
   const navigation = useNavigation();
   const [fruits, setFruits] = useState(EMPTY_FRUITS);
   const [request, setRequest] = useState(null);
   const [hungryUntil, setHungryUntil] = useState(null);
   const [speech, setSpeech] = useState('I WANT:');
-  const errorTimeoutRef = useRef(null);
+
+  // storage
   const { isEnabledNotifications } = useBackground();
+
+  // refs
+  const errorTimeoutRef = useRef(null);
   const nibboTranslateY = useRef(new Animated.Value(0)).current;
   const nibboRotate = useRef(new Animated.Value(0)).current;
   const isFed = hungryUntil && hungryUntil > Date.now();

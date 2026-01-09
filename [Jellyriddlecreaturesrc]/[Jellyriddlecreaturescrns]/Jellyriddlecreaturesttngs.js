@@ -5,13 +5,15 @@ import { useNavigation } from '@react-navigation/native';
 import LinearGradient from 'react-native-linear-gradient';
 import Toast from 'react-native-toast-message';
 
-import Jellyriddlecreaturebckgrnd from '../Jellyriddlecreaturecmpnts/Jellyriddlecreaturebckgrnd';
-import { useBackground } from '../Jellyriddlecreaturestr/jellyriddlecreaturecntxt';
-import Jellyriddlecreatureswtc from '../Jellyriddlecreaturecmpnts/Jellyriddlecreatureswtc';
+// local
+import Jellyriddlecreaturebckgrnd from '../[Jellyriddlecreaturecmpnts]/Jellyriddlecreaturebckgrnd';
+import { useBackground } from '../[Jellyriddlecreaturestr]/jellyriddlecreaturecntxt';
+import Jellyriddlecreatureswtc from '../[Jellyriddlecreaturecmpnts]/Jellyriddlecreatureswtc';
 import { setup } from '../jellyriddlecreaturestls';
 
 const STORAGE_BG = '@JELLY_BACKGROUND';
 
+// backs
 const BACKGROUNDS = [
   {
     id: 'pink',
@@ -36,8 +38,11 @@ const EMPTY_FRUITS = {
 
 const Jellyriddlecreaturesttngs = () => {
   const navigation = useNavigation();
-
+  // states
   const [selected, setSelected] = useState('pink');
+  const [hasProgress, setHasProgress] = useState(false);
+
+  // storage
   const {
     bgKey,
     changeBackground,
@@ -46,7 +51,6 @@ const Jellyriddlecreaturesttngs = () => {
     isEnabledNotifications,
     setIsEnabledNotifications,
   } = useBackground();
-  const [hasProgress, setHasProgress] = useState(false);
 
   useEffect(() => {
     chckJllPrgrss();
@@ -84,6 +88,8 @@ const Jellyriddlecreaturesttngs = () => {
   const toggleBgMusic = async musValue => {
     await AsyncStorage.setItem('jellymusic', JSON.stringify(musValue));
     setIsEnabledBgMusic(musValue);
+
+    console.log('togg mus');
   };
 
   const toggleNotification = async ntfValue => {
@@ -96,6 +102,8 @@ const Jellyriddlecreaturesttngs = () => {
 
     await AsyncStorage.setItem('jellynotification', JSON.stringify(ntfValue));
     setIsEnabledNotifications(ntfValue);
+
+    console.log('togg ntf');
   };
 
   const rssJllPrgrss = () => {
@@ -118,7 +126,7 @@ const Jellyriddlecreaturesttngs = () => {
             ]);
             setHasProgress(false);
           } catch (err) {
-            console.log('Reset error', err);
+            console.log('Reset error!!', err);
           }
         },
       },

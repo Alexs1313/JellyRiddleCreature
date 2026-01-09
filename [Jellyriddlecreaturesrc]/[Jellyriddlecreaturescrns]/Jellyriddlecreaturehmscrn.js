@@ -14,10 +14,12 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import Sound from 'react-native-sound';
 import { BlurView } from '@react-native-community/blur';
 
-import { useBackground } from '../Jellyriddlecreaturestr/jellyriddlecreaturecntxt';
-import Jellyriddlecreaturebckgrnd from '../Jellyriddlecreaturecmpnts/Jellyriddlecreaturebckgrnd';
+// local
+import { useBackground } from '../[Jellyriddlecreaturestr]/jellyriddlecreaturecntxt';
+import Jellyriddlecreaturebckgrnd from '../[Jellyriddlecreaturecmpnts]/Jellyriddlecreaturebckgrnd';
 import { home } from '../jellyriddlecreaturestls';
 
+//keys
 const STORAGE_KEY = '@JELLY_FRUITS';
 
 const STORAGE_DAILY_LAST_OPEN = '@DAILY_LAST_OPEN_DATE';
@@ -32,15 +34,13 @@ const EMPTY_FRUITS = {
 };
 
 const Jellyriddlecreaturehmscrn = () => {
+  // states
   const navigation = useNavigation();
   const [fruitsCount, setFruitsCount] = useState(EMPTY_FRUITS);
   const [showDailyModal, setShowDailyModal] = useState(false);
   const [dailyStreak, setDailyStreak] = useState(1);
   const nibboTranslateY = useState(new Animated.Value(0))[0];
   const nibboRotate = useState(new Animated.Value(0))[0];
-
-  const { isEnabledBgMusic, setIsEnabledBgMusic, setIsEnabledNotifications } =
-    useBackground();
   const [jellyTrackIndex, setJellyTrackIndex] = useState(0);
   const [sound, setSound] = useState(null);
   const jellyTracks = [
@@ -49,9 +49,16 @@ const Jellyriddlecreaturehmscrn = () => {
   ];
   const [homeSpeech, setHomeSpeech] = useState("Hi! I'm Nibbo!");
 
+  // storage
+  const { isEnabledBgMusic, setIsEnabledBgMusic, setIsEnabledNotifications } =
+    useBackground();
+
+  // effs
   useFocusEffect(
     useCallback(() => {
       checkDailyChallenge();
+
+      console.log('checked');
     }, []),
   );
 
@@ -150,7 +157,7 @@ const Jellyriddlecreaturehmscrn = () => {
 
       setDailyStreak(streak);
     } catch (err) {
-      console.log('Daily challenge error', err);
+      console.log('Daily challenge error =>', err);
     }
   };
 
@@ -171,7 +178,7 @@ const Jellyriddlecreaturehmscrn = () => {
             setHomeSpeech("Hi! I'm Nibbo!");
           }
         } catch (e) {
-          console.log('Hunger load error', e);
+          console.log('Hunger load error =>', e);
         }
       };
 
@@ -200,6 +207,8 @@ const Jellyriddlecreaturehmscrn = () => {
       sound.stop(() => {
         sound.release();
       });
+
+      console.log('play music!');
     }
 
     const jellyTrackPath = jellyTracks[index];
