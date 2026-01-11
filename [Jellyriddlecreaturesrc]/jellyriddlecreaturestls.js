@@ -411,7 +411,7 @@ export const home = StyleSheet.create({
     borderColor: '#7B1166',
   },
   jellycreaturegradbtnfeedtxt: {
-    fontSize: 24,
+    fontSize: 22,
     fontFamily: 'Nunito-Bold',
     color: '#7B1166',
   },
@@ -442,12 +442,12 @@ export const home = StyleSheet.create({
   },
   dailyClose: {
     position: 'absolute',
-    right: 16,
-    top: 21,
+    right: 12,
+    top: 10,
     zIndex: 10,
   },
   dailyTitle: {
-    fontSize: 24,
+    fontSize: 22,
     fontFamily: 'Nunito-Bold',
     color: '#7B1166',
     textAlign: 'center',
@@ -510,7 +510,7 @@ export const setup = StyleSheet.create({
   },
   bgRow: {
     flexDirection: 'row',
-    gap: 16,
+    gap: 12,
     marginTop: 13,
   },
   bgCard: {
@@ -540,7 +540,7 @@ export const setup = StyleSheet.create({
   },
   resetTxt: {
     color: '#fff',
-    fontSize: 22,
+    fontSize: 20,
     fontFamily: 'Nunito-Bold',
   },
   flexdirwrapper: {

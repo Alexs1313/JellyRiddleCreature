@@ -1,5 +1,12 @@
 import React from 'react';
-import { View, Text, Image, TouchableOpacity, Share } from 'react-native';
+import {
+  View,
+  Text,
+  Image,
+  TouchableOpacity,
+  Share,
+  Platform,
+} from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import LinearGradient from 'react-native-linear-gradient';
 
@@ -47,10 +54,24 @@ const Jellyriddlecreatureabt = () => {
               marginTop: 20,
             }}
           >
-            <Image
-              source={require('../../assets/images/aboutjelllylogo.png')}
-            />
-            <Image source={require('../../assets/images/aboutjelly.png')} />
+            {Platform.OS === 'ios' ? (
+              <>
+                <Image
+                  source={require('../../assets/images/aboutjelllylogo.png')}
+                />
+                <Image source={require('../../assets/images/aboutjelly.png')} />
+              </>
+            ) : (
+              <Image
+                source={require('../../assets/images/icon.png')}
+                style={{
+                  width: 166,
+                  height: 166,
+                  borderRadius: 40,
+                  alignSelf: 'center',
+                }}
+              />
+            )}
           </View>
         </View>
 

@@ -1,6 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { View, Text, Image, TouchableOpacity, Alert } from 'react-native';
+import {
+  View,
+  Text,
+  Image,
+  TouchableOpacity,
+  Alert,
+  Platform,
+} from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import LinearGradient from 'react-native-linear-gradient';
 import Toast from 'react-native-toast-message';
@@ -144,13 +151,15 @@ const Jellyriddlecreaturesttngs = () => {
 
         <View style={setup.box}>
           <Text style={setup.title}>SETTINGS</Text>
-          <View style={setup.flexdirwrapper}>
-            <Text style={setup.section}>MUSIC</Text>
-            <Jellyriddlecreatureswtc
-              value={isEnabledBgMusic}
-              onChange={() => toggleBgMusic(!isEnabledBgMusic)}
-            />
-          </View>
+          {Platform.OS === 'ios' && (
+            <View style={setup.flexdirwrapper}>
+              <Text style={setup.section}>MUSIC</Text>
+              <Jellyriddlecreatureswtc
+                value={isEnabledBgMusic}
+                onChange={() => toggleBgMusic(!isEnabledBgMusic)}
+              />
+            </View>
+          )}
           <View style={setup.flexdirwrapper}>
             <Text style={setup.section}>NOTIFICATION</Text>
             <Jellyriddlecreatureswtc

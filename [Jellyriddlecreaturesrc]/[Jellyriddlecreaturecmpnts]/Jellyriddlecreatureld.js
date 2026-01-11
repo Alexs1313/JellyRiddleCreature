@@ -7,7 +7,7 @@ const Jellyriddlecreatureld = () => {
   <!DOCTYPE html>
 <html>
 <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1.3" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <style>
     html, body {
       margin: 0;
@@ -104,6 +104,9 @@ const Jellyriddlecreatureld = () => {
           source={{ html: jellyCreatureLoader }}
           style={styles.loaderwebview}
           scrollEnabled={false}
+          showsVerticalScrollIndicator={false}
+          showsHorizontalScrollIndicator={false}
+          overScrollMode="never"
         />
       </View>
     </ImageBackground>

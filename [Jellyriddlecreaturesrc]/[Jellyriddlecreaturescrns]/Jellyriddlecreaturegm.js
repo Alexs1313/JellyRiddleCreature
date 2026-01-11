@@ -49,26 +49,27 @@ const FallingFruit = ({ fruit, onCatch }) => {
     Animated.timing(translateY, {
       toValue: height,
       duration: 3000,
-      useNativeDriver: true,
+      useNativeDriver: false,
     }).start();
   }, []);
 
   return (
-    <TouchableOpacity
-      style={[jellygame.fruit, { left: jllLft }]}
-      onPress={onCatch}
-      activeOpacity={0.9}
-    >
-      <Animated.Image
-        source={fruit.img}
-        style={{
-          width: 80,
-          height: 80,
-          resizeMode: 'contain',
+    <Animated.View
+      style={[
+        jellygame.fruit,
+        {
+          left: jllLft,
           transform: [{ translateY }],
-        }}
-      />
-    </TouchableOpacity>
+        },
+      ]}
+    >
+      <TouchableOpacity onPress={onCatch} activeOpacity={0.9}>
+        <Image
+          source={fruit.img}
+          style={{ width: 80, height: 80, resizeMode: 'contain' }}
+        />
+      </TouchableOpacity>
+    </Animated.View>
   );
 };
 
@@ -223,7 +224,12 @@ const Jellyriddlecreaturegm = () => {
           </View>
         </View>
 
-        <Modal visible={paused} transparent animationType="fade">
+        <Modal
+          visible={paused}
+          transparent
+          animationType="fade"
+          statusBarTranslucent={Platform.OS === 'android'}
+        >
           {Platform.OS === 'ios' && (
             <BlurView
               blurType="black"
@@ -276,7 +282,12 @@ const Jellyriddlecreaturegm = () => {
           </View>
         </Modal>
 
-        <Modal visible={gameOver} transparent animationType="fade">
+        <Modal
+          visible={gameOver}
+          transparent
+          animationType="fade"
+          statusBarTranslucent={Platform.OS === 'android'}
+        >
           {Platform.OS === 'ios' && (
             <BlurView
               blurType="black"
